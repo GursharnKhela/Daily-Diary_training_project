@@ -1,0 +1,1 @@
+# Daily-Diary_training_project
