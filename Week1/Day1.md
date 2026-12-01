@@ -1,6 +1,6 @@
 # Day 1 – Introduction to Cybersecurity
 
-**Date:** 22 June 2026  
+**Date:** 23 June 2026  
 **Topic:** Introduction to Cybersecurity
 
 ### 1. Topics Covered
