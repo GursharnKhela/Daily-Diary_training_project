@@ -1,6 +1,6 @@
 # Day 18 – Nmap Service Detection and OS Identification
 
-**Date:** 120 July 2026  
+**Date:** 12 July 2026  
 **Topic:** Nmap Service Detection and OS Identification
 
 ### 1. Topics Covered
